@@ -1113,6 +1113,7 @@ static int step_reti_calla(struct sim_device *dev, uint16_t ins)
 			dev->regs[MSP430_REG_PC] |= ((w1 & 0xF000) << 4);
 			dev->regs[MSP430_REG_SP] += 2;
 			cycles = 5;
+			break;
 
 		case 1:				/* CALLA Rd, x(Rd), @Rd, @Rd+ */
 			amode = (ins & 0x30) >> 4;
